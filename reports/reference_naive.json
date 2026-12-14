@@ -1,0 +1,50 @@
+{
+  "entrainement": {
+    "prevision": {
+      "naïf (vol du dernier mois)": {
+        "QLIKE": 0.3368,
+        "MSE log-variance": 0.723,
+        "MAE vol (pts)": 5.7326
+      }
+    },
+    "fonds_pilote_naif": {
+      "vol_realisee_pct": 10.68,
+      "ecart_moyen_cible_pts": 1.79,
+      "mois_hors_mandat_pct": 3.5,
+      "perte_max_pct": -35.9,
+      "perte_max_eur_M": -35.9,
+      "escalades_risk_manager": 1
+    },
+    "sp500_detenu_100pct": {
+      "vol_realisee_pct": 21.61,
+      "ecart_moyen_cible_pts": 9.3,
+      "mois_hors_mandat_pct": 60.8,
+      "perte_max_pct": -56.8,
+      "perte_max_eur_M": -56.8
+    }
+  },
+  "validation": {
+    "prevision": {
+      "naïf (vol du dernier mois)": {
+        "QLIKE": 0.5723,
+        "MSE log-variance": 1.1875,
+        "MAE vol (pts)": 5.0976
+      }
+    },
+    "fonds_pilote_naif": {
+      "vol_realisee_pct": 11.17,
+      "ecart_moyen_cible_pts": 2.49,
+      "mois_hors_mandat_pct": 4.2,
+      "perte_max_pct": -12.9,
+      "perte_max_eur_M": -12.9,
+      "escalades_risk_manager": 0
+    },
+    "sp500_detenu_100pct": {
+      "vol_realisee_pct": 15.48,
+      "ecart_moyen_cible_pts": 4.8,
+      "mois_hors_mandat_pct": 27.1,
+      "perte_max_pct": -19.4,
+      "perte_max_eur_M": -19.4
+    }
+  }
+}
