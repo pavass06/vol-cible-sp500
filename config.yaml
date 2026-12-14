@@ -1,0 +1,34 @@
+# Paramètres du projet : une seule source de vérité.
+# Toute modification passe par une PR et une entrée dans DECISIONS.md.
+
+seed: 42
+
+donnees:
+  source: "arch.data.sp500 (paquet Python arch, licence NCSA ; données d'origine Yahoo Finance)"
+  fichier_brut: data/raw/sp500.csv
+  # Empreinte SHA-256 du fichier brut écrit par batch/01_preparer_donnees.py.
+  # Si elle change, le jeu de données a changé : on s'arrête.
+  sha256: 2a9ee58ce8cb6244819e9c23e2fdaf83090f14491147ac6c630ebda163343fe4
+  fichier_prepare: data/processed/dataset.csv
+
+cible:
+  horizon_jours: 5          # on prévoit la vol des 5 prochaines séances (t+1 .. t+5)
+  annualisation: 252        # jours de bourse par an
+
+decision:
+  vol_cible: 0.10           # 10 % par an, mandat du fonds
+  levier_max: 1.5           # garde-fou : jamais plus de 150 % d'exposition
+  levier_min: 0.0           # garde-fou : jamais de vente à découvert
+  seuil_escalade: 0.50      # une variation d'exposition > 50 points en un jour remonte au directeur des risques
+  limite_mandat: 0.15       # un mois à plus de 15 % de vol réalisée = dépassement de mandat
+  encours_eur: 100000000    # 100 M€ sous gestion, pour traduire les résultats en euros
+
+modeles:
+  naif_fenetre_jours: 22    # modèle naïf : la vol du dernier mois (22 séances) reconduite
+
+decoupage:
+  # Découpage chronologique, jamais aléatoire (série temporelle).
+  entrainement: ["1999-01-01", "2010-12-31"]
+  validation:   ["2011-01-01", "2014-12-31"]
+  test:         ["2015-01-01", "2018-12-31"]   # verrouillé : ouvert une seule fois, au rendu final
+  purge_jours: 5            # la cible regarde 5 jours devant : on retire 5 jours à chaque frontière
