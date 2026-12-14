@@ -19,6 +19,29 @@ Sans pilotage, la vol du S&P 500 passe de 7 % à plus de 70 %. Avec une simple p
 | 2. OLS (25 %) | modèle HAR en OLS contre le naïf, en validation | à venir |
 | 3. Rendu final (50 %) | gradient boosting, ouverture unique du test, API, mémo client | à venir |
 
+## Consignes du cours
+
+Source : la page du cours, https://ecofinlearning.com/centrale-marseille, et l'annonce de l'enseignant.
+
+| Évaluation | Poids | Échéance |
+|---|---|---|
+| Jalon 1 : le projet et sa problématique | 10 % | bonifié avant le 15/12/2026, au plus tard le 16/12/2026 à 23 h 59 (le dernier commit poussé fait foi) |
+| Devoir sur table (45 min, seul, sans IA ni documents) | 15 % | 16/12/2026 |
+| Jalon 2 : une OLS ou une classification simple sur le projet | 25 % | fin janvier 2027 |
+| Présentation finale avec le code | 50 % | dernier bloc de cours (date à confirmer) |
+
+**Ce qui est attendu au jalon 1**, dans `docs/cahier-des-charges.md`, noté sur 5 :
+
+- **1 point** : la question en une phrase, avec quatre repères : une décision, une mesure, un périmètre, un responsable.
+- **5 points possibles, un par ligne** (le total reste plafonné à 5) : les lignes 1 à 5 du gabarit, à savoir la décision, la cible, la métrique, les garde-fous et les données. Chaque ligne doit être complète et propre au projet.
+- **Obligatoire mais non noté** :
+  - la ligne 6, le plan ;
+  - « Qui nous sommes » : la persona incarnée par l'équipe, puis pour chaque membre son parcours, le métier visé, pourquoi ce track et ses centres d'intérêt.
+  - Sans ces deux parties, le jalon n'est pas accepté.
+- **Un mail à l'enseignant** pour présenter le projet et l'équipe.
+
+L'esprit du projet : il ne s'agit pas d'aligner du code, mais de mener un projet data, de la problématique jusqu'au bout.
+
 ## Lire le projet en 5 minutes
 
 1. [**Le cahier des charges**](docs/cahier-des-charges.md) : la question, les six lignes, qui nous sommes.
