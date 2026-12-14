@@ -1,0 +1,16 @@
+{
+  "lignes": 5031,
+  "debut": "1999-01-04",
+  "fin": "2018-12-31",
+  "part_open_egal_cloture_veille": 0.398,
+  "plus_forte_baisse_jour_pct": -9.47,
+  "plus_forte_hausse_jour_pct": 10.96,
+  "sha256": "2a9ee58ce8cb6244819e9c23e2fdaf83090f14491147ac6c630ebda163343fe4",
+  "lignes_preparees": 5004,
+  "lignes_par_bloc": {
+    "entrainement": 2992,
+    "validation": 1001,
+    "test": 1001,
+    "purge": 10
+  }
+}
