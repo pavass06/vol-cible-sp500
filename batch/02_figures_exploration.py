@@ -63,7 +63,7 @@ def fig1_prix_et_vol(jeu, prix, cfg):
     ax1.minorticks_off()
     ax1.set_ylabel("points (échelle log)")
     ax1.set_title("Le S&P 500 et sa volatilité, 1999-2014", pad=22)
-    ax1.text(0, 1.02, "La volatilité n'est jamais à 10 % longtemps : elle reste basse des années, puis explose en quelques semaines.",
+    ax1.text(0, 1.02, "Calme pendant des années, la volatilité peut être multipliée par quatre en quelques semaines (automne 2008).",
              transform=ax1.transAxes, fontsize=9.5, color=style.TEXTE_2)
     for d, f, nom in EPISODES:
         milieu = pd.Timestamp(d) + (pd.Timestamp(f) - pd.Timestamp(d)) / 2
@@ -73,9 +73,8 @@ def fig1_prix_et_vol(jeu, prix, cfg):
 
     ax2.plot(vol.index, vol, color=style.BLEU, linewidth=1.1)
     ax2.axhline(100 * cfg["decision"]["vol_cible"], color=style.TEXTE, linewidth=1, linestyle="--")
-    ax2.text(pd.Timestamp("2005-06-01"), 3.0, "cible du fonds : 10 %", fontsize=9, color=style.TEXTE, ha="center")
-    ax2.annotate("", xy=(pd.Timestamp("2005-06-01"), 9.6), xytext=(pd.Timestamp("2005-06-01"), 5.2),
-                 arrowprops={"arrowstyle": "-|>", "color": style.TEXTE, "lw": 0.8})
+    ax2.text(pd.Timestamp("2017-01-01"), 12, "cible du fonds : 10 %", fontsize=9, color=style.TEXTE, ha="center",
+             va="bottom", bbox={"facecolor": "white", "edgecolor": "none", "pad": 2})
     pic = vol.idxmax()
     ax2.annotate(f"{vol.max():.0f} % le {pic:%d/%m/%Y}", xy=(pic, vol.max()), xytext=(pic + pd.Timedelta(days=500), 72),
                  fontsize=9, color=style.TEXTE, arrowprops={"arrowstyle": "-", "color": style.TEXTE_2, "lw": 0.8})

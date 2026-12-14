@@ -38,7 +38,7 @@ make setup        # installe les dépendances
 make reproduce    # données (empreinte vérifiée) -> figures -> barre naïve -> tests
 ```
 
-Le résultat attendu se termine par `13 passed` puis `OK : tout est reconstruit et les garde-fous passent.` Les figures de `docs/figures/` et les chiffres de `reports/` sont régénérés à l'identique.
+Le résultat attendu se termine par `13 passed` puis `OK : tout est reconstruit et les garde-fous passent.` Les chiffres de `reports/` sont régénérés à l'identique. Les figures de `docs/figures/` aussi, au rendu près selon la version de matplotlib.
 
 ## Organisation du dépôt
 
@@ -58,7 +58,7 @@ Le résultat attendu se termine par `13 passed` puis `OK : tout est reconstruit 
 | | |
 |---|---|
 | ![](docs/figures/01_prix_et_volatilite.png) | ![](docs/figures/02_memoire_de_la_volatilite.png) |
-| La vol reste basse des années, puis explose en quelques semaines. Le test 2015-2018 est masqué. | Le sens du marché ne se prévoit pas, son amplitude si : c'est ce qui rend le projet faisable. |
+| Calme pendant des années, la vol peut quadrupler en quelques semaines. Le test 2015-2018 est masqué. | Le sens du marché ne se prévoit pas, son amplitude si : c'est ce qui rend le projet faisable. |
 | ![](docs/figures/04_decoupage_temporel.png) | ![](docs/figures/05_metrique_asymetrique.png) |
 | Découpage chronologique avec une purge de 5 séances aux frontières. | QLIKE punit plus fort la sous-estimation, l'erreur qui coûte le plus au gérant. |
 
