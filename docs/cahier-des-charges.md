@@ -1,6 +1,6 @@
 # Cahier des charges : piloter un fonds à volatilité cible
 
-> **Équipe** : Julien Pavassier, Antonin Casals · **Catégorie** : Finance · **Jalon 1**, version du 14 décembre 2026
+> **Équipe** : Julien Pavassier, Antonin Cazals · **Catégorie** : Finance · **Jalon 1**, version du 14 décembre 2026
 > Toute modification de ce document passe par une pull request et une entrée dans [`DECISIONS.md`](../DECISIONS.md).
 
 ## La question
@@ -149,7 +149,7 @@ Une prévision de vol est prévisible là où le rendement ne l'est pas : l'ampl
 
 **Julien Pavassier** : élève de dernière année à Centrale Méditerranée, filière DéFI (économie et finance), après une année de césure. J'ai fait un échange de recherche à Imperial College London (modèles multi-agents et Monte Carlo en C++ et Python), puis des expériences sur les dérivés : vente de dérivés actions chez HSBC, puis calibration SVI et stratégies d'options auprès d'un desk d'options de taux. **Métier visé** : trader quantitatif, en prop trading ou en hedge fund. **Pourquoi ce track** : le machine learning, c'est apprendre à décider sous incertitude avec des coûts asymétriques, et c'est le quotidien d'un trader. **Centres d'intérêt** : échecs, basket, surf, photographie.
 
-**Antonin Casals** : *[à compléter par Antonin]* Après *[formation d'origine]*, j'ai suivi le master de Damien Lamberton *[intitulé exact à vérifier]* et fait un stage de quant chez EY. **Métier visé** : quant en finance de marché *[préciser : pricing, risque, trading]*. **Pourquoi ce track** : *[à compléter]*. **Centres d'intérêt** : *[à compléter]*.
+**Antonin Cazals** : *[à compléter par Antonin]* Après *[formation d'origine]*, j'ai suivi le master de Damien Lamberton *[intitulé exact à vérifier]* et fait un stage de quant chez EY. **Métier visé** : quant en finance de marché *[préciser : pricing, risque, trading]*. **Pourquoi ce track** : *[à compléter]*. **Centres d'intérêt** : *[à compléter]*.
 
 ---
 

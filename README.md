@@ -3,7 +3,7 @@
 **Prévoir la volatilité des 5 prochaines séances pour piloter, chaque soir, l'exposition d'un fonds qui promet 10 % de vol par an.**
 
 Projet du cours de machine learning de Sitraka Forler, Centrale Méditerranée, option DDEFI, 2026-2027.
-Équipe : Julien Pavassier et Antonin Casals, catégorie Finance.
+Équipe : Julien Pavassier et Antonin Cazals, catégorie Finance.
 
 > **La question.** Chaque soir de bourse, la gérante du fonds « MQP Vol Cible 10 » doit-elle augmenter ou réduire son exposition au S&P 500, entre 0 % et 150 %, pour que la volatilité réalisée du fonds reste au plus près de 10 % par an, mesurée par l'écart absolu moyen entre la volatilité mensuelle et la cible sur 2015-2018 ?
 
